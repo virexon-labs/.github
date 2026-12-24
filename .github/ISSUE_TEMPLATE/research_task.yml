@@ -1,27 +1,28 @@
 name: Research task
 description: Submit a research task
 title: "[Research task] "
+labels: ["question"]
 body:
   - type: textarea
-    id: field_0
+    id: research_question
     attributes:
       label: "Research question"
     validations:
       required: true
   - type: textarea
-    id: field_1
+    id: hypothesis_and_method
     attributes:
       label: "Hypothesis and method"
     validations:
       required: true
   - type: textarea
-    id: field_2
+    id: success_criteria
     attributes:
       label: "Success criteria"
     validations:
       required: true
   - type: textarea
-    id: field_3
+    id: time_budget_and_deliverable
     attributes:
       label: "Time budget and deliverable"
     validations:
