@@ -1,0 +1,28 @@
+name: Bug report
+description: Submit a bug report
+title: "[Bug report] "
+body:
+  - type: textarea
+    id: field_0
+    attributes:
+      label: "Observed behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: field_1
+    attributes:
+      label: "Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: field_2
+    attributes:
+      label: "Steps to reproduce (sanitize sensitive data)"
+    validations:
+      required: true
+  - type: textarea
+    id: field_3
+    attributes:
+      label: "Environment"
+    validations:
+      required: false
