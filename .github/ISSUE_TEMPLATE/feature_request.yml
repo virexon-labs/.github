@@ -1,33 +1,34 @@
 name: Feature request
 description: Submit a feature request
 title: "[Feature request] "
+labels: ["enhancement"]
 body:
   - type: textarea
-    id: field_0
+    id: problem
     attributes:
       label: "Problem statement"
     validations:
       required: true
   - type: textarea
-    id: field_1
+    id: scope
     attributes:
       label: "Scope"
     validations:
       required: true
   - type: textarea
-    id: field_2
+    id: acceptance_criteria
     attributes:
       label: "Acceptance criteria"
     validations:
       required: true
   - type: textarea
-    id: field_3
+    id: out_of_scope
     attributes:
       label: "Out of scope"
     validations:
       required: false
   - type: textarea
-    id: field_4
+    id: estimate_and_risks
     attributes:
       label: "Estimate and risks"
     validations:
