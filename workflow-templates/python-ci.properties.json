@@ -3,5 +3,8 @@
   "description": "Lint, test and secret scan for Python 3.12 uv projects.",
   "categories": [
     "Python"
+  ],
+  "filePatterns": [
+    "pyproject.toml$"
   ]
 }
