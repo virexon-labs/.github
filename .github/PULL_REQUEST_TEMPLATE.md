@@ -5,6 +5,7 @@
 ## Verification and demo / measured result
 
 ## AI evaluation (if applicable)
+Record quality, latency and cost.
 
 ## Cost and limitations (required)
 Record actual or estimated cost, known limitations and risks. If none, explicitly state why.
